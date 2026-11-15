@@ -64,7 +64,7 @@
       "android": {
         "mode": "play",
         "groupName": "timetable-tester",
-        "groupUrl": "https://group.google.com/g/timetable-tester",
+        "groupUrl": "https://groups.google.com/g/timetable-tester",
         "testerUrl": "https://play.google.com/apps/testing/com.javuno.timetable",
         "storeUrl": "https://play.google.com/store/apps/details?id=com.javuno.timetable"
       },
