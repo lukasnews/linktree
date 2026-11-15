@@ -60,6 +60,7 @@
     {
       "id": "timetable",
       "name": "Familienplaner",
+      "icon": "assets/Familienkalender_app-icon-512.png",
       "android": {
         "mode": "play",
         "groupName": "timetable-tester",
