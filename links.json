@@ -9,6 +9,11 @@
           "description": "Kalender und Dienstplan",
           "url": "https://kalender.chaoten.online",
           "icon": "🗓"
+        },
+        {
+          "title": "Challenge",
+          "url": "https://challenge.chaoten.online",
+          "icon": "🆚️"
         }
       ]
     }
